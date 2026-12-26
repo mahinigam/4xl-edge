@@ -10,6 +10,14 @@
 
 </div>
 
+<p align="center">
+  <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/4xl-edge-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/4xl-edge-light.svg" />
+      <img alt="4xl-edge — adaptive editorial SVG plate" src="./assets/4xl-edge-light.svg" width="100%" />
+    </picture>
+</p>
+
 ## Overview
 4XL Edge intelligently understands what hardware is available, selects an appropriate execution path, uses the Snapdragon NPU when supported, falls back gracefully when necessary, and keeps your images local whenever possible.
 
